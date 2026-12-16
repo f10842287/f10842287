@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:302139,100:a56d91&amp;height=180&amp;section=header&amp;text=Ronny%20%7C%20%E3%81%82%E3%81%BF%E3%81%BE%E3%82%8A&amp;fontSize=38&amp;fontColor=ffffff" alt="Ronny | あみまり" />
+  <img src="./banner.png" width="100%" alt="Ronny" />
 </p>
 
 ## 關於我
 
-<img align="right" src="./profile.gif" width="220" alt="Profile GIF" />
+<img align="right" src="https://raw.githubusercontent.com/f10842287/f10842287/main/profile.gif" width="220" alt="Profile GIF" />
 
 - 學歷：國立臺北科技大學 資訊工程碩士
 - 職業：軟體工程師
@@ -29,25 +29,16 @@
 
 ## 專案
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/f10842287/cashFlow">cashFlow</a></strong>
-<p>現金流管理系統</p>
-</td>
-<td width="50%" valign="top">
-<strong><a href="https://github.com/f10842287/eihin-profile">eihin-profile</a></strong>
-<p>個人介紹網站</p>
-</td>
-</tr>
-</table>
+- **[cashFlow](https://github.com/f10842287/cashFlow)** — 現金流管理系統
+- **[eihin-profile](https://github.com/f10842287/eihin-profile)** — 個人介紹網站
 
-<p align="right"><a href="https://github.com/f10842287?tab=repositories">查看所有專案 →</a></p>
+[查看所有專案 →](https://github.com/f10842287?tab=repositories)
 
 ## GitHub 活動紀錄
 
+<!-- 首次執行 snake workflow 成功後才會顯示動畫 -->
 <p align="center">
-  <a href="https://github.com/f10842287?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=f10842287&amp;bg_color=0d1117&amp;color=d889b1&amp;line=d889b1&amp;point=ffffff&amp;area=true&amp;hide_border=true" alt="GitHub 活動紀錄" /></a>
+  <img width="100%" src="https://raw.githubusercontent.com/f10842287/f10842287/output/github-snake.svg" alt="GitHub 貢獻紀錄動畫" />
 </p>
 
 <p align="center"><a href="https://github.com/f10842287?tab=overview">查看 GitHub 貢獻紀錄</a></p>
