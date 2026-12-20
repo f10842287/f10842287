@@ -6,7 +6,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/f10842287/f10842287/main/profile.gif" width="220" alt="Profile GIF" />
 
-- 學歷：國立臺北科技大學 資訊工程碩士
+- 學歷：國立臺北科技大學 資訊工程系碩士
 - 職業：軟體工程師
 - 語言能力：JLPT N1
 - 興趣：跑步、動畫、日劇
